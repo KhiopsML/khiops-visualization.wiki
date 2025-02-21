@@ -6,5 +6,7 @@ Eg to update from 18 -> 19
 
 `yarn add typescript@5.6 --save-dev`
 
+And follow the steps
+
 
 cf https://medium.com/zestgeek/upgrading-angular-18-to-angular-19-a-step-by-step-guide-420867e551df
