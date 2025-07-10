@@ -2,8 +2,6 @@
 - [Stéphane] Vérifier les pbs de peer-dep, entre le package.json et le package.lock, si nécessaire supprimer le yarn.lock, package-lock.json, tt réinstaller et tester 
 - [Stéphane] ```yarn setTag x.y.z``` pour tager et pusher
 - [AUTO] A chaque tag commençant par v*, lancement de la CI avec publication de la release en DRAFT
-- [Luc-Aurélien] dl de l’exe, signature et upload
-- [Stéphane] Lancer manuellement l'action "Update latest.yml with SHA512 Hash" pour supprimer le size et modifier le Hash de latest.yml
 - [Stéphane] création de la release note
 - [Stéphane] publication en Beta ou Latest
 - [Stéphane] Fermer la milestone github
