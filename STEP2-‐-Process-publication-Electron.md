@@ -1,7 +1,7 @@
-- [Stéphane] pointer vers la bonne version du NPM de khiops-visualization, # yarn install
-- [Stéphane] Vérifier les pbs de peer-dep, entre le package.json et le package.lock, si nécessaire supprimer le yarn.lock, package-lock.json, tt réinstaller et tester 
-- [Stéphane] ```yarn setTag x.y.z``` pour tager et pusher
-- [AUTO] A chaque tag commençant par v*, lancement de la CI avec publication de la release en DRAFT
-- [Stéphane] création de la release note
-- [Stéphane] publication en Beta ou Latest
-- [Stéphane] Fermer la milestone github
+- [Manual] point to the correct version of the NPM of khiops-visualization, # yarn install
+- [Manual] Check the peer-dep problems, between the package.json and the package.lock, if necessary delete the yarn.lock, package-lock.json, reinstall and test 
+- [Manual] ```yarn setTag x.y.z``` to tag and push
+- [AUTO] For each tag starting with v*, launch of the CI with publication of the release in DRAFT
+- [Manual] creation of the release note
+- [Manual] publication in Beta or Latest
+- [Manual] Close github milestone
