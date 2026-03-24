@@ -1,8 +1,8 @@
-* checker que les unit tests sont OK
-* checker que les e2e tests sont OK
-* checker avec un yarn electron:windows:local la release se lance
-(il peut y avoir des cas ou le component de visu ne se lance pas une fois packagé)
-* ```yarn setTag x.y.z``` (pour tager et pusher auto)
-* publier manuellement depuis Github Actions
-* créer la release github et la release note
-* fermer la milestone github
+* check that the unit tests are OK
+* check that the e2e tests are OK
+* check with a yarn electron:windows:local the release is launched
+(there may be cases where the visual component does not launch once packaged)
+* ```yarn setTag x.y.z``` (for tagging and auto pushing)
+* manually publish from Github Actions
+* create the github release and the release note
+* close the github milestone
